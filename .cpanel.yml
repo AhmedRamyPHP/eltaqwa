@@ -1,0 +1,6 @@
+---
+deployment:
+  tasks:
+    - export DEPLOYPATH=$HOME/public_html
+    - /bin/cp -R app bootstrap config database lang resources routes artisan composer.json composer.lock $DEPLOYPATH/
+    - /bin/cp -R public/. $DEPLOYPATH/
