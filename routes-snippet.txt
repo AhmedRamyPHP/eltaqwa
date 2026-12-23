@@ -1,0 +1,2 @@
+// routes/web.php  (جنب Route::livewire('/products', 'product-list');)
+Route::livewire('/wholesale', 'wholesale')->name('wholesale');

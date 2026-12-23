@@ -1,0 +1,3 @@
+الملفين دول هم نفس ملفي ⚡orders و ⚡sales بس من غير إيموجي في الاسم (عشان ويندوز).
+- orders.blade.php  -> انسخ محتواه في resources/views/components/admin/⚡orders.blade.php (ملف جديد: اعمله لو مش موجود)
+- sales.blade.php   -> انسخ محتواه فوق resources/views/components/admin/⚡sales.blade.php

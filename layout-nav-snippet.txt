@@ -1,0 +1,3 @@
+في resources/views/components/layouts/shop.blade.php جوه <nav> بعد رابط المنتجات:
+
+<a href="/wholesale" class="hover:text-indigo-600 transition">جملة</a>
